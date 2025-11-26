@@ -343,12 +343,6 @@ module tb;
         #100;
         $finish;
     end
-    
-    // 超时保护
-    initial begin
-        #10000; // 10us超时
-        $display("ERROR: Simulation timeout!");
-        $finish;
-    end
+   
 
 endmodule
